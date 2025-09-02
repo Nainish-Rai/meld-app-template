@@ -14,7 +14,7 @@ export default function Home() {
       <FeatureSection />
       <LogosSection />
       <FeatureTwoSection />
-      <div className="bg-[url('/clouds.webp')]  bg-top bg-no-repeat">
+      <div className="bg-[url('/clouds.webp')] mx-auto  bg-top bg-no-repeat">
         <FeatureSectionThree />
         <Testimonial />
       </div>

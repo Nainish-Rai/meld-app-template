@@ -72,8 +72,8 @@ const Testimonial = () => {
   );
 
   return (
-    <section className="py-32 mx-auto">
-      <div className="container flex flex-col items-center gap-4">
+    <section className="py-32  w-full  mx-auto">
+      <div className="w-full mx-auto flex flex-col items-center gap-4">
         <div className="flex items-center gap-1 text-sm font-medium">
           <Heart className="h-4 fill-accent w-auto " />
           Loved by thousands of teams
@@ -90,7 +90,7 @@ const Testimonial = () => {
           slides instantly.
         </p>
       </div>
-      <div className="lg:container">
+      <div className=" mx-auto w-full">
         <div className="mt-16 space-y-4">
           <Carousel
             opts={{

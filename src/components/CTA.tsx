@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 const CtaSection = () => {
   return (
     <section className="py-32">
-      <div className="container  overflow-hidden">
+      <div className="container mx-auto  overflow-hidden">
         <div className="relative bg-blue-200 mx-auto flex max-w-7xl flex-col justify-between gap-6 overflow-hidden rounded-xl border bg- md:flex-row">
           <div className="max-w-xl self-center p-6 md:p-12">
             <h2 className="mb-3 text-7xl  tracking-tighter text-foreground  md:mb-4 md:text-6xl lg:mb-6">
